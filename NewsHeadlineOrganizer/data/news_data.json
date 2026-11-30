@@ -1,0 +1,371 @@
+[
+  {
+    "title": "AI tools are changing the way software teams work",
+    "description": "A sample technology headline for demonstrating the organizer.",
+    "url": "https://example.com/sample-ai",
+    "source": "Demo Technology",
+    "published_at": "2026-11-23T08:30:00+00:00",
+    "category": "Technology",
+    "fetched_at": "2026-11-23T08:35:00+00:00"
+  },
+  {
+    "title": "Global markets watch new economic indicators",
+    "description": "A sample business headline for the dashboard.",
+    "url": "https://example.com/sample-markets",
+    "source": "Demo Business",
+    "published_at": "2026-11-22T10:00:00+00:00",
+    "category": "Business",
+    "fetched_at": "2026-11-22T10:05:00+00:00"
+  },
+  {
+    "title": "Cricket teams prepare for the upcoming series",
+    "description": "A sample sports headline.",
+    "url": "https://example.com/sample-cricket",
+    "source": "Demo Sports",
+    "published_at": "2026-11-21T12:00:00+00:00",
+    "category": "Sports",
+    "fetched_at": "2026-11-21T12:05:00+00:00"
+  },
+  {
+    "title": "Nepal PM India visit LIVE: Saryu-Kamala Express from Ayodhya to Janakpur, Nepal inaugurated today - The Hindu",
+    "description": "Nepal PM India visit LIVE: Saryu-Kamala Express from Ayodhya to Janakpur, Nepal inaugurated today The Hindu Ayodhya-Janakpur train, Rs 15,000 crore package, 8 MoUs: Key takeaways from PM Modi and Balen Shah meet The Times of India Nepal’s rapper-turned-PM seals aid deal with India’s Narendra Modi Financial Times India to give $1.62 billion aid package to Nepal for reconstruction after deadly floods Telegraph India A PM Who Wears Dark Glasses And Boots! Rediff",
+    "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPRi1rXzlya1hfdlVjcWRxYkFNdUF4d01CREF0cjhHUnJVTXBKeFp4b21kejVxdXVVcEt5M2pIdmhiM2hORUlHbWhFMVlSQi01VjlTLXkzRUh6Uy10UlZDeDdCU3laUVdINDJiWGwwQ2tTNVM3WFI0aU9xRUpZX3N1bDEyc1EzZURESHBUck84ajROajJmcC03R1JGbnpRd3haU3NYTWl6LVRISmtDT2NtQVpzSXBUaVBmWTFRUTdFSnVlRkFxdkZXXzZZQnlJYk9hdkVsMVB6ZHF4QWhhbUtIZ2VuQno2RlpkTlQ5dGRsdWdfcUVNRXQ4eDdSMFQ5RWVjdVHSAYgCQVVfeXFMT0c5UjlUaVBqN3IwcUhBQnhjTTk0OXJxakNEc3pDVEdkQ0RBVVlYQm9RMkhUQmZCYVlHVUMwSkRiZldxMC0zejJLNXA0aUh1bHdWdFlOSmRaZ2ZxNE9RanBrbFRZVGZkNTVkNWFwcEJfU1RPcllLWlB2d0s5T2pMcmdCbFpKSDRKd0hjTGVDZGxUdEFwTk9aeExhV3I1YU0zalZiSjd6VFJtTVlGcGFfcG9QMkhCNnlCRnpJYWVNQ2ZSLXd1cUV5eUZCeGlRRUExYlhmaDlncDBoRUN3WHFPR0x2SndYRXBZUm5hZzllZGt4Zzg5eUtKTmk5QzRvYmFpNTRZVUZLTjRa?oc=5",
+    "source": "The Hindu",
+    "published_at": "2026-11-23T09:52:36+00:00",
+    "category": "Technology",
+    "fetched_at": "2026-11-23T10:02:15.676709+00:00"
+  },
+  {
+    "title": "India finds sample of popular Bisleri water unsafe, to widen checks to all brands - Reuters",
+    "description": "India finds sample of popular Bisleri water unsafe, to widen checks to all brands Reuters Bisleri Controversy: Govt to test packaged water brands across India amid Bisleri 'unsafe' samples row | India News The Times of India \"Water Safe For Consumption\": Bisleri After Regulator Flags Carcinogens NDTV Bisleri faces prosecution after potentially carcinogenic chemicals found in water sample The News Minute Is Bisleri water safe? The company cites independent laboratory tests and more than 90 quality checks while disputing the food regulator's findings PGurus",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbVhZanItQzQtSUpybTFaaC1hd3JSdEhmSmtRRm9lNmUydjNfcktzWGhJaWd6UUxoYTY5aEZCdDF0OUZ5MU5iXzUwQkxZS2xrYTlVa3RTdjFzZUlTNzQzNTdtdUQ2VEdiSmJJYjdjeHNOckRRMnFmeVJFWW1fbmJQM2FYV0xZTDdOeUN5WmVqWlp4bVBWSzYtblktOXFtRXBqQzUzNFZhclowSWU0d0JGRVlFYVNVZHA1MUF0ZkR2V29JaDlkRWI0ZEY1c1dxXy1nN002dDJR?oc=5",
+    "source": "Reuters",
+    "published_at": "2026-11-22T16:11:00+00:00",
+    "category": "Business",
+    "fetched_at": "2026-11-23T10:02:15.676713+00:00"
+  },
+  {
+    "title": "YouTuber Dhruv Rathee Faces Non-Bailable Warrant In 2018 Defamation Case - NDTV",
+    "description": "YouTuber Dhruv Rathee Faces Non-Bailable Warrant In 2018 Defamation Case NDTV See more headlines and perspectives on Google News",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQTlDem82UndEUlg5UEQwT1BobU1RWHMxRVFEajRPd0Q3NkI1aERsem5HSWthU3dDZTI1eklnM2ZlQWlPZGV2eFg3aDJLRDN6enluaGh5WDlqZWdzc1ZhRy1NeVQ0cTZYWnAycWhCdXF1OFdHck9UNzczN0NVWDlveFFOVENHOTVNbG5ZS0VZT0Z3Y2dNbG0xS1laOTBPQlhBalhINnAzcGRUZEZmR0RMR3hib9IBuwFBVV95cUxNcnkycGNDdU5VZXYtQ0JDb1Yxc1d3Y25mZ3lHRnZ3OV80QmZlWkFRTkc4NWNMNFQzMmdjZ3VVX2lvNzlmY1I0U3laQ1RBSmFFdE1xT0dvS0E0bEpfOU0zeGpDblRtMFFPMncwS3o4M2F6R1cyb292NjhuNGk3b2RXVGRfX2E1MllQV1VzbzRNS1ZsS09KdUNLdDhQRUJ6VGhKX1ZiTWNBb3RieWpiaXdPdWJ1dzEzOE5jdldr?oc=5",
+    "source": "NDTV",
+    "published_at": "2026-11-23T08:19:49+00:00",
+    "category": "Technology",
+    "fetched_at": "2026-11-23T10:02:15.676717+00:00"
+  },
+  {
+    "title": "Rahul Gandhi’s Gaza remarks expose old fault lines between Congress and Left - The Hindu",
+    "description": "Rahul Gandhi’s Gaza remarks expose old fault lines between Congress and Left The Hindu Between Nehru And Netanyahu, Rahul Gandhi Faces An Uncomfortable Question NDTV Rahul Gandhi 'clarifies' after allies criticise remark on Hamas and Israel The Times of India Shashi Tharoor backs Rahul's stand on Israel-Palestine, says it reflects India's long-held position The New Indian Express Rahul Gandhi’s Foreign Policy Ideas Akin to BJP's but With a Twist of Opposition The Quint",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdDROYXF0bWFHYllidUlOVG1NT3d1RDZkV2h3bXRUWUpONGxVc1ZNU1F5R3NqdVRMWWtKU2l2bnRwWFNyaEtfdU9jX2hVVDl5ZGlKV3c0MWdOZnI5SjloWTJQRndHYmFQT2tPR3pEUGNVcEpoNTZIbWJNcnNoMm5EZC1XVTRUV1RULWFRV1lvM19URGEycmoyalBmUE0wd2k0Q2w3ZUp4MTcycTNqQ1c3Y0h6YjhmS1h3d2pTU19JNnhPUVAxWmp5X2pFM0p5MFXSAdYBQVVfeXFMUExwM2hFUjREcXFOSFByNkpsVF92aTlDQ05IRVlKVURiX0JTN0E1YjRfNU9lMFdaV3JYNUF4SnNiaVJFYUpYZjZqSkhhbDVEMWpKby1lWEU5cjg3TEluMGtmOUlERzNoZUFNREhwTnJzN2xKZGM4cF9Ncml3VXFQOGM4QmZpb1J3TUkxSnZDeWM1cXJqSklPX21qZExnZVFGUHVOLUhDV2ZTWWsxUjJhNHR3QUtFb3NZY29ieElaMW9rMzZlUmJZSXpMM1pzelBkcW8wRjJYdw?oc=5",
+    "source": "The Hindu",
+    "published_at": "2026-11-23T07:00:47+00:00",
+    "category": "General",
+    "fetched_at": "2026-11-23T10:02:15.676721+00:00"
+  },
+  {
+    "title": "COP31 talks fail as EU, others reject any climate deal without language on a fossil fuel phase-out - The Hindu",
+    "description": "COP31 talks fail as EU, others reject any climate deal without language on a fossil fuel phase-out The Hindu COP31 climate talks fail to reach deal amid fossil fuel and money rows BBC 31st Conference of the Parties (COP 31) to the UNFCCC Drishti IAS Saudi Arabia's influence loomed large over failed COP31 deal Reuters Cop31 left Chris Bowen stuck between petrostates and climate reality. But the f-word failure is not his alone The Guardian",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVkRpNkxWeXdiVHlkMThkYUhfdnc2Zk1mNFZBQVZRakYzZkExcWRlMGZpb2x5My1TdTYyUUNfdHhMSkFXNUlHVWhMbUF5ZHplV3kzYlJ1bFc1MEUxS0ctZ0ZyVnhxRTN1Y2ZWTjdDZTNTTTUwdVg2MEsyc2ZKQWlBQUtoQzhwRTJIYnl3eTZDemVuN3F4Y1lNVmtEcG15bURqRzNHVmp1Y3daeHpfYU90VDBPQUhuUVhZemxzei1aRkRyajlwZnhoVHFZY9IB0gFBVV95cUxQTTFqTkRZaXdNNHN2SWJ6SVNzcElOT19qOXF2VXNyd3pwRjcxQlBGcWpyaXlsUmt1Q19YUWowZkdVU1A2QkFqd0pRNHFyLV9XS2k0SG13VXpfWkI5STRRMVVBcUcxS25zaTVKYjMzREZJV0pBMWpvVDI4X3F3RW1KdVVEUTlaNGVET0RhVkc2VzJaX0E5OGNiYWFOYkVwcnNoTk9zcUlrM3dCU3l3NWxfaUxwX2lIMnhHc2poa2pMbEwyakN4a2dFcS1IRWR2MkdKNFE?oc=5",
+    "source": "The Hindu",
+    "published_at": "2026-11-23T07:46:58+00:00",
+    "category": "Technology",
+    "fetched_at": "2026-11-23T10:02:15.676724+00:00"
+  },
+  {
+    "title": "Financials drag Indian shares down on profit-taking after four-week rally - Reuters",
+    "description": "Financials drag Indian shares down on profit-taking after four-week rally Reuters Stock market crash today: Investors lose Rs 4.65 lakh crore; top reasons why BSE Sensex, Nifty50 are down The Times of India Stock Market LIVE Updates, Sensex Today: Sensex Drops 1,200 Points, US Markets Decline NDTV Stock markets decline in early trade amid global sell-off, profit taking after two-day rally The Hindu Stock Market Today Live November 23: Sensex drops over 1,100 pts, Nifty below 25,500 as global sell-off weighs on markets BusinessLine",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdDVfby1VRHZ6aGZYVDB2dU9SSjlQRGlJcUUxQm5Gdk9vWkU4UG15RFdHeTZxVjZQUzVNLXRmX3FjVndPRFJQQzdoNWNsUlRMeEQzdWVxWE1RVWp3TUM2WnJRc2lqamVnM1Vlek5LdU1rZjVRNEdVOUNkMVpoNTRLQlMxRFlfUXZzd1JOQ2J2QUI2S0wzMTRUWnN5aVhrTG5qSmk0Mzc0NFEwU1owcEpPNlljaw?oc=5",
+    "source": "Reuters",
+    "published_at": "2026-11-23T02:37:00+00:00",
+    "category": "Business",
+    "fetched_at": "2026-11-23T10:02:15.676728+00:00"
+  },
+  {
+    "title": "Acting like Bahubali? Supreme Court pulls up Bihar judge who held cop guilty of contempt - Bar and Bench",
+    "description": "Acting like Bahubali? Supreme Court pulls up Bihar judge who held cop guilty of contempt Bar and Bench Don't Act Like 'Bahubali' Without Knowing Law: Supreme Court To Bihar Judge NDTV 'Stop Acting Like Bahubali': Supreme Court Chides Bihar Sessions Judge For Order Punishing SP For... Live Law ‘Don’t act like Robin Hood or Bahubali’: SC rebukes Bihar judge for convicting SP Hindustan Times 'Stop Acting Like A Baahubali': SC Rebukes Bihar Judge Deccan Chronicle",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRnNyMkdkRWE0V1dGaVJsajl4VWVIU1ZjeFNwekZWNGRqNV9VeFpXR1JTb3pSb1hDb2JMYTlIZjZQcmJEUlZ5SHcwcndBNFVtcFItWTdSSGRYa2lEelNXclRXbS12b3ZIS0hmS01ycWR1QXh0TFpSaXFZVmZ0TVQzOHFOaURURmc1WHZZTnduMTktWTB6WjZRLUZSWXhsSGxFYkt4LURURWxIY3R0OUlsbEdmenRiaTdNN3pHYtIBygFBVV95cUxORjl2ZkJQTkI2REdSbmNWbGFfbEU2bmdMNF9KaGZvZ1JGbUt2N20wb18tMW9wVlVsRUo3a1U2N1gyM3E3T3lfbHVtWkJWcU9sNzZ3T1o0V2ZJdWI1UHJxcjRUQmtSTVpxWTBJVUlCOUlUc25MSUlaYWgxTlBxWnpLbVVrNVNYNFNEdFoxY1FPOWJlMnZLUmFJSUVwUWRXMnMwenFYdThsR1dzSmVxQl9CRWtYOFR1eEowQVhsQmRiTFowYzRmNjU0T0N3?oc=5",
+    "source": "Bar and Bench",
+    "published_at": "2026-11-23T08:02:35+00:00",
+    "category": "General",
+    "fetched_at": "2026-11-23T10:02:15.676732+00:00"
+  },
+  {
+    "title": "Why Mumbai Entrepreneur Gets \"Triggered\" By NRIs Praising India's Quality Of Life - NDTV",
+    "description": "Why Mumbai Entrepreneur Gets \"Triggered\" By NRIs Praising India's Quality Of Life NDTV",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSnd6cFhhYXA0V2FaQWZrU3l5TEY0TVQzc3FEbDRzOXVRSTZWMlBOWTlDdjZnRV9MVkcwMElxNnBUMWE0YTVDSjNScEtQaUYzVmNGR09TZTJ5Zm9fMjgtWElFRl94XzZXb0pJMkYwcGkwb19XOFZJOGN2MnNtZ3NvbjNoZzNBMmxpSWdOUVBGZzNTMl81Zk9CZWt6ZXVSaHI3QUlFX0dPUldra3hoMWdpdDVtV2dVaFhnMnd30gHDAUFVX3lxTE9URWdkNDdTemplZmFyVk5zUzgzd0tkT3RlZUNDVWx5ajNwaU1QT1E4bFJfRFVLWW15ZmpIUjVMam9GWVVtdGh2M2FTUXkydUVVQnlNVm9CM1pQOUR6SlRUblBaYmgwVFdZQzBtNFQyendOTVJJemFXY2hYaXZkWmtxTXhhWjJXTks1WkRtcFJNaXBfb1NFb2VKLUw5LUJNQkE0S1ZER2ZJbXNEZHJ6YlJvOU5zUlZqUHVaSzlQanJPYnI3VQ?oc=5",
+    "source": "NDTV",
+    "published_at": "2026-11-23T06:33:14+00:00",
+    "category": "Technology",
+    "fetched_at": "2026-11-23T10:02:15.676735+00:00"
+  },
+  {
+    "title": "‘Haven’t invited me to discuss Indus waters’: Pak minister Musadik Malik evades questions on IWT, ‘cut off hands’ remark | India News - Hindustan Times",
+    "description": "‘Haven’t invited me to discuss Indus waters’: Pak minister Musadik Malik evades questions on IWT, ‘cut off hands’ remark | India News Hindustan Times First SCO Civilisational Dialogue Forum adopts ‘Indraprastha Communiqué’ to strengthen cultural cooperation News On AIR Pak minister seeks India's invitation for talks on Indus Waters Treaty, avoids questions on past threat The New Indian Express Indus Treaty on Pakistan's agenda, but no ‘no formal bilateral talks’ with India at SCO forum Telegraph India 'Haven't been invited to discuss Indus': Pakistani minister dodges question on 'cut off hands' threat The Times of India",
+    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPbDZ4QXJqZ0FubUE2UEROeC1UUzE5WHQwS2JwdzhYN3V2eHhZaE5IYTJIelBOOFVqX1ZWYmJ0OXltYjBKUmdFcTd6VVoyanl3WVRUaENhakJzNGhJcmRvanF2aVdQcERCRkNUVlVTX1BGX0MyMVVMSUEzNWllSHpib016M2UtWGpSZ1FoTFQzM2ZsMV81WUctU1JxS2ZpUVdPQUxrVUVWa3N0LVowWEJ3YjVaZ3lfbW14a3NiU0dma0R5LTZ5RG0tbVh1c2dPVlVrbXdrS3FUVUFmM3lUUkxldVMyWW4tRVEwcTkxV2Z4bFVEQkdiZ0J30gH8AUFVX3lxTE44dUtmZV93ZGtHOXBpQ19zWjU0MFhfZ0p4QTZ2cEd0Z3k5OHRTcG0weHdVTTJKZjRwbEs3TEYxcFFYMjkzOEdkSFluUkZLdmRiQmF1TEJyRDE0TXFGUU1sbnBGS21qa2lfT3JQOWd3aWY1alFzeUsySWo0Q2xoR3hLQW83eWVUTWdkYUxMU0RyWk16a1ZOZ0ZXcVd1eE5WMVRaV1o0aWtlRUI3THJPS0RRc1owODNfUU9Ba3RjN2hoU21mcFNlTXZKMVBMS0tWVndhMnQ4amc5NXRYUzVBTE9ILVRyd3M3T1RtWGVpemdHYVJpdVU0MkVwdUcwMw?oc=5",
+    "source": "Hindustan Times",
+    "published_at": "2026-11-22T15:45:15+00:00",
+    "category": "Technology",
+    "fetched_at": "2026-11-23T10:02:15.676738+00:00"
+  },
+  {
+    "title": "India strengthens position as Asia's third-largest power, narrows gap with China: Asia Power Index... - Moneycontrol.com",
+    "description": "India strengthens position as Asia's third-largest power, narrows gap with China: Asia Power Index... Moneycontrol.com India gains influence Lowy Institute India 3rd Biggest Asian Power, PM Modi 2nd Most Effective Leader: Report NDTV India retains 3rd spot in Asia power rankings despite economic dip: Report The Times of India Rijiju credits Modi's leadership as India improves its score in Asia Power Index The New Indian Express",
+    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNRUlpVmVOcEQyc0V0eHR2WkFZYkhtY2RZa085UGluam03QzFaSk5XQ01WQWFiYXBWM25kZkpKRkpJN3ROeFY0cGRScVJQODhMLTdCek9SMVNQZXBlZ3FwV0puQW5xOHQzdUNSdmtoSExyWXphWThjVDlzbkV4RXhXNTAyTW9NclhoUGk1dXBHTFlRb0dCdVR1eHpLSktENTdLanV2dVBQS1JBdDFiUEZWMTZRZGJCdkw0cEs0WGNNU0FaNXBINnVyaWVFa1p6SEhlMjJZbTFpM3o0Mmk5cE13WnlrVmdmeWo5amxfRGlzcV91dkR0QzlzUTNn0gH_AUFVX3lxTE9MdXBiMlo5Z1lSVDc2NS12XzZrMmRYTDEyT2R2SThwUmVlS0U4bnVFdGFxVmxyeUlHUC0xeEczYlNibkROMkV1S0lfeWt4b21lcmUtSFN0Yl9OTXhyRzhwQ1A0X3FSZlZ0NkZSZHB5ZzhmenVjZXVxSkppaUE1UEFhbjV2ZHpGbEVkNm5pMHJYQVcxd010OVd0c0xmTXNzd1hsODU4WmotT0UtR215RVpjSnhVQXV3Qlh4cElZUzFJVlRNcWVpWjN5MUk4TWRQaFJLalZMVzlTc3I3WkxNZ3lOM09BczNaSlNsbkNpV0VRTDhzaTFqSjFVRVZLbzFMQQ?oc=5",
+    "source": "Moneycontrol.com",
+    "published_at": "2026-11-23T04:59:59+00:00",
+    "category": "Technology",
+    "fetched_at": "2026-11-23T10:02:15.676742+00:00"
+  },
+  {
+    "title": "Did China Smuggle Chemical For 100 Missiles To Bangladesh? Secret Cargo Seized - NDTV",
+    "description": "Did China Smuggle Chemical For 100 Missiles To Bangladesh? Secret Cargo Seized NDTV China shipped missile material to Bangladesh? Indonesia intercepts secret cargo India Today Indonesian navy detains Bangladesh-bound ship carrying 405 tonnes of sodium perchlorate National Herald Indonesian Navy seizes Bangladesh-bound ship carrying 405 tonnes of explosive-making material The Shillong Times Millions Of SIMs, 405 Tonnes Chemical, No Buyer: The Mystery Behind China's Bangladesh-Bound Ship | Exclusive News18",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVHMteDZVWnlBb3hIOE5DbGRDN3FNVmg4Q1QtakRmTzNsYUxGbm8xOV9ZWFFadFZicTZfSVExMHlNYkt0b2dfQlpuM1JBc1dPV2hCRWxQb05QaVdfRENXdWljY3VGXzhLMkwzRjVWTWxmM3Q2QnVhNWNoSEYtbXlZenRuUnB4cVg0S1AtaWlYSHhVQmVKME1kR2RfdkNWS0I2bmRUMDYzWkpWNG42eUl2dlM4a2hjUQ?oc=5",
+    "source": "NDTV",
+    "published_at": "2026-11-23T07:46:08+00:00",
+    "category": "Technology",
+    "fetched_at": "2026-11-23T10:02:15.676751+00:00"
+  },
+  {
+    "title": "Meta AI head Alexandr Wang warns about AI; says: Superintelligence is coming, but how 'dangerous' it will be depends on humans as ... - The Times of India",
+    "description": "Meta AI head Alexandr Wang warns about AI; says: Superintelligence is coming, but how 'dangerous' it will be depends on humans as ... The Times of India AI superintelligence ‘arriving’ warns top Meta executive Al Jazeera The AI Riemann hypothesis proof is true, independent mathematicians confirm Scientific American AI has conquered mathematics’ greatest challenge The Economist Anthropic worker claims to have solved a Holy Grail of math problems with the help of AI CNN",
+    "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxPa25UN0V2aVNxWVdfZHY2RG9fZjl6VjhDankwd1g3Mzgwb0lEdDRZY1RaUncwQk5mMUpwcVN6dzdOdU9qRFExaUc5ajFfWnRBTWFXTjJ2Y3NiZ3MySzB0TmZVdXItdkpYOEhreHljbUs4SWNHa2M1VGxwd3JHTkVWeUNXdWtVZDJpM2tpSmF5Um1NOWRGX1poNlhGZ2FhdTIxclFkelJUeWVnN0x3WDYxUEh4THlqYmRHeUVyRkdQQ3BISDFvY2UxTEVuUFN4bTNxYlV6REV4S0NfNWhVRHlpckxqWmhXN2UwaU1aUTFQRFMtVC13Rlp0WWNOSllJdUxZNGlGWlhBckpYVVJwRThxZzV3VmVMWUR5WUN0MmRlUGlJbVRlTzVJV1c3Sm51QmY4b1E?oc=5",
+    "source": "The Times of India",
+    "published_at": "2026-11-23T02:41:00+00:00",
+    "category": "Technology",
+    "fetched_at": "2026-11-23T10:02:15.676755+00:00"
+  },
+  {
+    "title": "Three killed at Ohio baby shower and nine shot at California concert in seperate weekend attacks - The New Indian Express",
+    "description": "Three killed at Ohio baby shower and nine shot at California concert in seperate weekend attacks The New Indian Express 3 killed and 1 wounded in shooting at Ohio baby shower; 1 man in custody, police say The Hindu Ohio shooting: 3 killed, 1 injured at event venue; two suspects in custody The Times of India Teen girl and grandad shot dead as dad opens fire at his own kid's baby shower Daily Star Parma police identify 2 victims in deadly baby shower shooting Yahoo",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNd0tOOHZtYVZmUTgzZ1p1X0NoRjlvVFdwbEUybnFaYzNUdWpXQXBEcHNWam1lc0VHYVVyMnBJeFNRUTJIM3YtNV9RWWNzaTN1OEEwMjZTQTZFcmtLRjlubHFNa05MWVYzWDY2NmN1ZEF5TC1xbG9EVDdlRENZa0hyczlQUXgtU3lBbGRHTW9PaVdXT1FmdVV2aFJWVHlDTDVFdEVJSEpOVDZFX2xDYlZIM0tQUEM0ZEtCSEpJYTVtYW45ZDBTSVJSSVVjSXlWaldOZlVwOHFUX21wS3NxeENBZdIB7gFBVV95cUxQeXE5ZFZIdXFvRkRfcDRCanJTQnR6SXFrS0d6WTlXVzg3bWM2MVZCUVQybTNnSTdiUS1XYTIzV0ltWWZLWVJsUUl2RWdMOC1jZ19TN0pvZDZMVTJmSkF0Z3hqcHF6WHVNeTR1ZFpXQVhFc3BTYWdLT2o4SUc0cFRtWTdDc1VGcFJKQzdjOWpWMWtpNE9IeDhGLW1YNVc4dWhIWWZ2RDJYVjhQR2RCWEZUWk1Xa25HU2NUcHNYbEZCV2hOUkFpZkhvQUJaS2Zpc2pYa0EwZ2g4Z1dKbmZEY0hFT050X1FRckVFdlc0cG93?oc=5",
+    "source": "The New Indian Express",
+    "published_at": "2026-11-23T05:29:50+00:00",
+    "category": "Technology",
+    "fetched_at": "2026-11-23T10:02:15.676758+00:00"
+  },
+  {
+    "title": "Russian drone strike traps 14 in Kyiv region as cargo ship burns off Finland - Investing.com",
+    "description": "Russian drone strike traps 14 in Kyiv region as cargo ship burns off Finland Investing.com Boy, 7, pulled alive from rubble hours after Russian strike on Ukraine, rescuers say BBC Ukraine war briefing: Race to find survivors after Russian attack on apartment block kills at least 11 The Guardian At least 4 killed in Russian drone attacks on Kyiv region, officials say Reuters Russian drone strike collapses apartment building in Kyiv region, 14 feared trapped The Times of India",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdWI0Q0RTcmFob3BvTUttMVdhYml1RU5iQ1p5MjRaRmI0T1NmUE96aThPaW9WWEpudjQwTkZwMnBRM19tY2pmbUNYWmpDYlo1Qk1xUUVDMmpBaWNDbkVkUExsNXd3ZDlocElwaWUwLXlOaEJJaktETEh1WTFCSWp0ZTkzRjZtWFNXd01seDhwWUZJc2d2TGdoZmNZSU8zREZUdzdZeXg3NnlEZmJJTW4tQl9WRzNYcVlLOUJOX1FMdEUtcHdhN2M0?oc=5",
+    "source": "Investing.com",
+    "published_at": "2026-11-22T09:45:15+00:00",
+    "category": "Technology",
+    "fetched_at": "2026-11-23T10:02:15.676761+00:00"
+  },
+  {
+    "title": "Investors gives a thumbs down to Tata Steel-APL Apollo $1.67 billion deal, plunging shares - CNBC",
+    "description": "Investors gives a thumbs down to Tata Steel-APL Apollo $1.67 billion deal, plunging shares CNBC Tata Steel and Promoters of APL Apollo Enter into a Comprehensive Agreement to Build an Indian Steel Tubes and Colour Coated Products Powerhouse Targeting 15.5 Million Tonnes of Capacity Tata Steel Tata Steel to acquire 26.6% promoter stake in APL Apollo; another 26% via open offer The Hindu Bloodbath in APL Apollo shares: How much worse can the fall be and what should investors do? The Economic Times Why Tata Steel Sold Two Key Businesses To APL Apollo For Rs 28,000 Crore NDTV",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1jeEdMSW5TM2dJdzk1MGFKRHVtTnVUNmtNQWJzbC1NeGhVRnJfQTlCNDVYcl8xQ3dCTkgzLWZYUzhJeklkd1BMWjFLYjBwcFZ3cUVnTzVvbC1jWHcwY2RfQ0xtdHUzTVBxU24tck52bEZIYTRVLUZ6YThLZ2w2SHfSAYQBQVVfeXFMTTJDUUREdXJ4bFhIUzU3dXhNUXdJVnBrVGpIek92RVMyQkpWVXZrRHBjbzlIaEF3a2RQYVNuNkdscmNYQ3pYbkVKX21TdFNqMHN1NGUyZzhrRHZoTkdtVmJXN29iN3FHdUlVUzJNQXZpcUxhUGxLMnNIR2N0ZFhpdkdLZzU0?oc=5",
+    "source": "CNBC",
+    "published_at": "2026-11-23T04:17:00+00:00",
+    "category": "Business",
+    "fetched_at": "2026-11-23T10:02:15.676765+00:00"
+  },
+  {
+    "title": "Indian rupee could rise to 91.50/$ on equity inflows, HDFC Bank's treasury head says - Reuters",
+    "description": "Indian rupee could rise to 91.50/$ on equity inflows, HDFC Bank's treasury head says Reuters Rupee declines 23 paise to 92.85 against U.S. dollar in early trade The Hindu Rupee's recovery bonanza, why liquor stocks are falling, and more... Finshots Rupee snaps five-day winning streak, falls 23 paise to 92.85 against US dollar The Times of India Rupee falls 23 paise to 92.85 against dollar after five-day rally National Herald",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOd3pBMG1XeGk3X0tmdVlkOWFnRlhTS3h3a1VyZkFhbElMZ2NXa3hPdjVEdkxUYWlxWTZZbmxLV1RSZlV6NDNSQmVXUUVkaV9RSzRodXB1TWw0bkw3Sm02OXVSNGNxS3VHWk95WTN1c19Pa0pEWVlGYmVrSnFnRVNqVzNXbDRiOWx4clplN0d4T2kxUDBxQmNrR2MtNk81T0RWbTBYNml3Q1RnMk45MDN6NGpoeTVJblA3c3BORnhR?oc=5",
+    "source": "Reuters",
+    "published_at": "2026-11-23T03:12:00+00:00",
+    "category": "Business",
+    "fetched_at": "2026-11-23T10:02:15.676768+00:00"
+  },
+  {
+    "title": "Oil Prices Slide as AI Bubble Fears Rattle Global Markets - Crude Oil Prices Today | OilPrice.com",
+    "description": "Oil Prices Slide as AI Bubble Fears Rattle Global Markets Crude Oil Prices Today | OilPrice.com Oil holds in tight range as Gulf attacks sustain risk premium Reuters Oil Markets Are Betting on a Surplus That Hasn't Arrived Yet Crude Oil Prices Today | OilPrice.com Oil gains on Iran war worries and short-covering ahead of Thanksgiving holiday CNBC Natural Gas and Oil Forecast: AI Selloff Drags Oil Lower, Can WTI Break $83.69? FXEmpire",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWHFpaDhkd0NXUHA1MWpDSzVZZzUtN3A5Xy1sMXZBNEZ3TGdSUklBTlgxR1o3YVgzM2pRbjRKcmdqSmlyX2pvYVJzUHhqRVczN29oUGo3Y0hCRkl3ZTFHSXNPVDNjNkZIVXJpcUNTTDBNYl9oTzV6em1QT0FaVFpDZG1UTlJsTUpEcHlPNFZxRVY5NndyT3dKMDJLa3lBUnZqQUxzc3IzMGZ1ck1mUHc1bGFEUdIBuAFBVV95cUxNU29rRW1Nakh1b3FCXzViX1JYTXFlcGVpekFsVXdvQTVhejRDcklGMElENHFDYVFXeHBlS2czdzJhWmpKZU5fVlE3MVZZOHFYcGt5aTlINlpEdlY5bVQ4Si10Rm1ZT1ViZmNCQ0luQkFvT3pvOE92eUU1NUZEWVd0Smd5M01SWmZFTTBTdE94ajl0NU9aQ1pyY3ZyVmFRUnItUlpHOGJzR1o5dm16b3AzRzNSYm5VZ09S?oc=5",
+    "source": "Crude Oil Prices Today | OilPrice.com",
+    "published_at": "2026-11-23T05:50:00+00:00",
+    "category": "Technology",
+    "fetched_at": "2026-11-23T10:02:15.676772+00:00"
+  },
+  {
+    "title": "Asian stock markets tumble as AI bubble fears mount - Al Jazeera",
+    "description": "Asian stock markets tumble as AI bubble fears mount Al Jazeera US futures bounce as Asia scrambles to slow AI stocks rout Reuters Wall Street set to rebound after AI stock sell-off Financial Times Asian shares mostly fall after S&P 500 drops 3.7% into a correction Yahoo Finance Asia’s Efforts to Stem Stock Rout See Mixed Results Bloomberg.com",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaWg2VjJNckwyMnpNTjV6cnBRckpmX2hndGxyM29qMnU0aml6bUNicGJPNXJKdzludzVfYVNhSHpJR0xhZjJMeHFDM3d4MldqQUJPbE9ha3VFbjMyLXFEeS1VSkFxejNJN2czNFlnMF9uNGdnb2lPUUdoTmZZeUFrbHFfNjVsZzc5QUVSR3hST2VYaDB1S2dYd0ktRWNoSHNmQUHSAacBQVVfeXFMUHlLZVl5SzNCcWd0RjktYlZwT2pDLXNDZmg1dzNKQ2k4VFZaa08xWjhQcEFubzhxYnpsZWxQU3ZIaGZSZlFzOGlrY3RRNUlLczVZRk8xN05VdkduMFRaVy03ME5zMWFtT0JSSWRqTzZ0cjVtUVBwYzJ5LWZhM0FiOFlSSlJHS1ZhcmZqeGlFdi1CLTBLeVpVSFNJVElhSnQxQmU4WS1hSWM?oc=5",
+    "source": "Al Jazeera",
+    "published_at": "2026-11-23T09:21:03+00:00",
+    "category": "Business",
+    "fetched_at": "2026-11-23T10:02:15.676775+00:00"
+  },
+  {
+    "title": "Who skipped work for GTA VI? Dutch staff, young men, and US soldiers - EU Perspectives",
+    "description": "Who skipped work for GTA VI? Dutch staff, young men, and US soldiers EU Perspectives GTA 6 sales hit $3.8bn in a single day - the biggest entertainment launch in history BBC Grand Theft Auto VI Now Available Rockstar Games Grand Theft Auto VI Shatters Entertainment Box Office Records with $3.79 Billion in Day One Retail Sales Take-Two Interactive Software, Inc. ‘More than just a game’: How GTA VI’s blockbuster launch fuels a booming content economy CNBC",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNkpxMEg5VGpKSFhobTdvVWtqVzQxZ09TMklFOFBHUzhlRGFLdWdWNWtRclBnckk0R0NnbUlZZjlaYlc5SmUwN3UyZmxiUkVDQnU1dFdTTUdaY0lsTEh0OFVJdFlSUFdDSUNCX0RaWnNKTTFaSDE3WWROTUhBbjlSeFh1ODAyaEVnVktJVS1fNVBpNjJCZUE?oc=5",
+    "source": "EU Perspectives",
+    "published_at": "2026-11-22T12:09:04+00:00",
+    "category": "Technology",
+    "fetched_at": "2026-11-23T10:02:15.676778+00:00"
+  },
+  {
+    "title": "Apple TV's Black Friday deal goes hard: Get 6 months of streaming for over 50% off - Mashable",
+    "description": "Apple TV's Black Friday deal goes hard: Get 6 months of streaming for over 50% off Mashable Black Friday Prime Video add-on deals are here, from Apple TV to HBO Max USA Today A Guide to the Best Black Friday Streaming Deals: See Platforms, Prices & Plans for Less Billboard You can grab two months of Paramount Plus for just $2.99 for Black Friday The Verge Apple TV is now $6.99/month (50% off) for Black Friday, details here 9to5Mac",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5DeEJNaGQ1b09UdFdpRjdBb24wdGhnNUdhdDBtQkVXVnZBWW1EdTgyeWk2R18zdmhlbnJRZnRSNkxoS1VpckZkZ3U0TGZYQUZZNTM3dk1RMk5TYm1zMUEwNDJZX2YtWC1tNUdpUzNfYw?oc=5",
+    "source": "Mashable",
+    "published_at": "2026-11-20T15:10:47+00:00",
+    "category": "Technology",
+    "fetched_at": "2026-11-23T10:02:15.676782+00:00"
+  },
+  {
+    "title": "AFG-A vs HKG Cricket Scorecard, 9th Match, Group A at Doha, November 23, 2026 - Cricinfo",
+    "description": "AFG-A vs HKG Cricket Scorecard, 9th Match, Group A at Doha, November 23, 2026 Cricinfo",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTm8yclZxUFl1SFdRa2ZRZG1MWW5EWEtGa0dMbldDdjhqSXJGZmp6VVJZejJlM3FDLUJjcFRseWpiY2dReGR0U1N6MlNhYm1UaEZXWHhUQWtxUnEyTm8wRlp4T2JJTlliOWNJcEF0Y1dweGJLRkFuc1ZGVlhDaTd3Tkdoc2RjSHR5S1EyRlQ5c3JWaHZyejg1WnFoRmxHaEZ2LTZPLTZHbVFnRnhFeWJvNkxDYXhqemgySFd3VWtjRk1JbTA2QXBlODhNUFpPcjVmQ1pKRHBQVGdDb252YVZZ?oc=5",
+    "source": "Cricinfo",
+    "published_at": "2026-11-23T04:38:59+00:00",
+    "category": "Sports",
+    "fetched_at": "2026-11-23T10:02:15.676786+00:00"
+  },
+  {
+    "title": "Apple iPhone 18 Release Date: Production Milestone Suggests March Launch Timeline - Forbes",
+    "description": "Apple iPhone 18 Release Date: Production Milestone Suggests March Launch Timeline Forbes Apple's iPhone 18, iPhone 18e and MacBook Neo 2 may land sooner than you think PhoneArena iPhone Air 2 dummy unit gives early look at rumoured dual-camera design 91Mobiles Apple’s Early 2027 Launch Plans Include 5 New Products: Report Beebom Gadgets iPhone 18 launch inching closer: From new chip to expected India price, here's everything we know so far India Today",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOX0dfNHFGczBNa0JnT1I1LWFqUmd3U3Eta3dIUEVZb1Rua1VabktpblhhZk1Fd2NRQzRVMVVTZGlDalBDYTU0RlRwNVVpRmwxaHNvaVZPTzJUQ1BfckJYWW15aGQtVHdmOVU0czRIVy1fVEpuZkg2eTYxRWtndlJDTUpNS2I4QlBvcVg3TU9qaDdHSE5iNHk4eWFQRktvbl9EWVVpQ1JhcGZpdm9YT2R1U0VIdDBwR2hhZ2JhLVBZLXNkVUZnVjBsaHBSZ0dydw?oc=5",
+    "source": "Forbes",
+    "published_at": "2026-11-22T11:16:00+00:00",
+    "category": "Technology",
+    "fetched_at": "2026-11-23T10:02:15.676789+00:00"
+  },
+  {
+    "title": "Kavya Maran And Anirudh Ravichander Twin In Monochrome At Their 2nd Wedding Reception - NDTV",
+    "description": "Kavya Maran And Anirudh Ravichander Twin In Monochrome At Their 2nd Wedding Reception NDTV Political rivals, cinema veterans share spotlight at Anirudh-Kavya wedding reception The Hindu Stalin, EPS, Vijay share a frame without Trisha & don’t ‘judge’ Owaisi for guard of honour ThePrint In pictures: Rajinikanth, Kamal Haasan, Vijay attend Anirudh Ravichander’s reception Telegraph India Anirudh Ravichander and Kaviya Maran's reception: Sangeetha poses with newlyweds; C Joseph Vijay attends earlier; Rajinikanth, Ajith Kumar and MS Dhoni join celebrations The Times of India",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVmU4T1ZRd1hTaDhsSG50RThscmN5dDdPLTdOWTFXR3BiSlAzTUozQ0hvTWMwTl91aFJfcVo2VGZQamhKV0hHbVowQzU0N2M2VE1JNUM4dE9JelM5YWdnZV9IUWNZYTBJbmhzMDlNZnVGWXRVXzRuNlVrMHBtc2lDZXdRYTk2TVBLMHRwcjgwNXNHWl9FTG9MbTg2T2pUNWxPWExwMk84T1RCdW5FZ0N0aHNnYXJwWXVhSGttem1KUTNzeFp2Q3kyb0hGTU9xM0IzbDhn0gHbAUFVX3lxTE9CN0JPSHVGZmlSaEU5TWh5amk3M0FsZXk4QmtwM0tpZ1daQTMzemU2aVpSOHBlWDdhT2JlaUhNZ2k1S1BobkJaMEdSdjhzUWdKQ0VIemYwUGpnemxpa25oTlZHVmw3M2NVT3lDWmwxRVFhMkllX0hWRjBqOW9BVzRacVRhMkVxTG8waHVTZXQzd3I5WHA0SUlmeE5TSnhvVExjUFFYNWxqcExkT0NYY0J5Y19IcTRTeWtlR3JFYm5vWll6MXVEM2MxSi00Qm9GclEybGthMVRtd1FaTQ?oc=5",
+    "source": "NDTV",
+    "published_at": "2026-11-23T05:03:20+00:00",
+    "category": "Technology",
+    "fetched_at": "2026-11-23T10:02:15.676792+00:00"
+  },
+  {
+    "title": "'I'm Proud Of It': AR Rahman Reveals He Turned Down 10-12 Films To Work On Ranbir Kapoor's Ramayana - NDTV",
+    "description": "'I'm Proud Of It': AR Rahman Reveals He Turned Down 10-12 Films To Work On Ranbir Kapoor's Ramayana NDTV AR Rahman turned down 10-12 films to focus on ‘Ramayana’ music, spent three years on project Telegraph India AR Rahman Reveals Turning Down 10-12 Films For Ramayana, Shares, \"Ravana Tandav Had 12-13 Versions\" Bollywood Bubble \"I Left Almost 10-12 Movies\" - AR Rahman On His Commitment Towards Ramayana | Filmfare.com Filmfare A R Rahman makes ASTONISHING revelations at IFFI 2026: “I LEFT 10-12 films for Ramayana; ‘Ravana Tandav’ went through 12-13 versions…‘Hai Rama’ song is a very sensuous song, but the raga used was very bhakti” Bollywood Hungama",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQa19CZWgxOHIxU3VyWEE3dXlLWHBPLUEyeVRiTElKSWR1d0hnMC1wV1FQWnJKT3dPdEJhOW54aFBnQzFoOC01cXpqbnp6ZWY2S29yX3ZXaS1CSDc2TC1EMFlTaDd0T0VrSG1nZEN1WWYxOWp4M0lJd0tqd3h1dF9PX1VfLWhPWVdMaEEzbksxQ3RDZjN4UTU0VEl4LWxxUHdIVFpXS3FqOHhoSDhKejVxWF9MMkRFOXZ6VkpiSTU3b3JQT0U4MzZNV2VxdGxoektUZjRPR9IB3AFBVV95cUxQN3pNUXM2U01UYWxHYjNFYWV1ZzB0bnpzaXB5UHNNYncyVDIwczliUDk5VjB0YmVIZUhUZ2R4UnB4YlZta1JkR0duajNmaWFGQl9JOFhUdkVfd0EzNFdUenZSajJlOHJLdnRSMkpHelJMOEhTQ2lzdkFZOS02akt4QXV5cV9Lb3NnT2JYN3JtczdaeXBKa3hBWm1abTJObjU2aGFVdGhDYWJnZ0tRaTlRbzRUM2d4RHc4UUZrVWtkQXNxa3BLX3pIT1RjNWx5UTd4X2Viem9yUXFuWHRa?oc=5",
+    "source": "NDTV",
+    "published_at": "2026-11-23T05:58:30+00:00",
+    "category": "Entertainment",
+    "fetched_at": "2026-11-23T10:02:15.676796+00:00"
+  },
+  {
+    "title": "Sapna Choudhary Files For Divorce From Husband Veer Sahu After 6 Years Of Marriage, Hints At Infidelity - NDTV",
+    "description": "Sapna Choudhary Files For Divorce From Husband Veer Sahu After 6 Years Of Marriage, Hints At Infidelity NDTV Haryanvi singer Sapna Choudhary ends six-year marriage with actor Veer Sahu Telegraph India Singer Sapna Choudhary breaks silence on divorce, hints at infidelity India Today 'Things aren't good...': Sapna Choudhary on divorce from Veer Sahu NewsBytes Sapna Choudhary Files For Divorce From Veer Amid Domestic Violence Row, Weighs In On Remarriage BollywoodShaadis",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNX3ptMHQwYmw2OHBqeEE5cmZSbGVpcUhGU1RTNjMtbWI4Ym5FelFjZFhnSUdGTDJyZnp1OW5lNEVSX21aVkN4Vm0tcjhOdjRqRlIzdHY5TFRHVXJuNElna1RfZDRWMndTVGJEUUtCTWhaRl9vOVhSdEFrdGtZVmFIVS16eUVWaDJ1SXhfdURVSmxGRnJoQkc3X1VpdzVLdTZRbzFoNzY5eXJpUHBVT2VqaXJFS2YyUUVrQmU4eVoxck5xeDNNeUhKaW9iQkpfU2lHX3VRTldJMnI5dGo1ZTFj0gHnAUFVX3lxTE52S3VMYTRYUWRjajMxSkpHNkY0WUNLLTAweUx1UkMzYS1obm1UMlF4Y241MlBiaTNSbWozUFA1QWhMbWN4N1hFaGNDTmw3S0xQNl9SUTJ2aS1iWGM5cUJhWnVJQ1prQXREQWIyOHBIdHNkaHJoWEFQZXBDX2VmQXJwdFc1TzhhdktTNS1pekpiY1FHVFg3NXllajkwTnZXN2JSRk9vXzdQc2JtbnUwVEdlb2ctQXNyWTNMUTZXeDRpckxZQjVCQzkzeThtWktNYXJjdFNHUG5namZuZmN5SUI1WHJBbHNKYw?oc=5",
+    "source": "NDTV",
+    "published_at": "2026-11-23T04:21:23+00:00",
+    "category": "Entertainment",
+    "fetched_at": "2026-11-23T10:02:15.676799+00:00"
+  },
+  {
+    "title": "‘Ramayana’ Sets New U.S. Box Office Record for Indian Films - TheWrap",
+    "description": "‘Ramayana’ Sets New U.S. Box Office Record for Indian Films TheWrap ‘Ramayana’ crosses Rs 1000 crore at domestic box office, earns over Rs 1600 crore globally The Hindu Nitesh Tiwari’s ‘Ramayana’ all set to join Rs 1,700-crore club at global box office Telegraph India Ramayana (Hindi) Won't Enter 800 Crore Club Rediff Ramayana Box Office Collection Day 18: Ranbir Kapoor's Film Earns More Than Dhurandhar 2 In India On 3rd Sunday NDTV",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUHdlUTE5NGNvcm85T245aUtiRm5GZzZTVGRmNTExS2hPdTgxUnhRYzFOZmVZS3A5UEFUNmphQjZGM3MxaWpfOGpmaWdYMnRIN0pqalNQMkJoX0wtUDdwMk1tUWZIdEdfc2k0RFVTbUJyOWxWRVQ3c01scHlfdEVYQkxjQ01HS1VEYTA5NnlNSHdTVUZLb0RSSDBHVE56VHZlMm1oWUp6ODk?oc=5",
+    "source": "TheWrap",
+    "published_at": "2026-11-22T19:32:22+00:00",
+    "category": "Entertainment",
+    "fetched_at": "2026-11-23T10:02:15.676803+00:00"
+  },
+  {
+    "title": "IND vs NZ first Test Day 5: New Zealand batters blunt Indian attack; match ends in draw - The Hindu",
+    "description": "IND vs NZ first Test Day 5: New Zealand batters blunt Indian attack; match ends in draw The Hindu Big changes on the WTC27 standings following Wellington draw ICC 'Why is saliva still not allowed?': 'Frustrated' Shubman Gill questions ICC rule after Wellington draw The Times of India Can India still reach the WTC final? What the Wellington Test means for their chances Telegraph India Ind vs NZ Test series | Fifteen overs to go, five wickets to take. Why did India give up? Deccan Herald",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRWRMbnRIclEtZTdJT25VQmE0bzlUZ2tlbldscVRjM3BaZVY0eFFHajB0MHdGdXJZaXFLLW9tZ0RWVDloNDc1Y3FIa3FCWUwwNERxd1VQWU1XMlVTWVJGWEtCS0p0d011a1UyUFdxS083Q21JWXlpeUx0NHZRcFZqekRuVlp1R3V3eXVINHVWNEZiUkZiaFlXUlFvN1NRd0RoWnRETy1hWHJfalMyMlRFSmRVUHZyTlh2T2hZNmhB0gHEAUFVX3lxTE4tTkZ2VnhZNkdiUS1qd2NKdGxKOU1TeF9sQlp5UzU3RG9ISnI4YjFYZHhxNkl2Sk0yMm9PbHFtcE81NjlTVWVpa2xPSWxqLXU5V3Jyd1c4TlZHRjhtclZWZmdKQnR2Q05fcXA4WElPR3hySlktV0YxTTlaMTlDZkk3MlVhdnB5Y3g2V25WQ1NQVm5BOFpzZ0djOUkxdVIyWGNESkNCV3ZGM3pNaEtHOGxSX3pKdndQNUhCNGtKdm1uM0ZIMVE?oc=5",
+    "source": "The Hindu",
+    "published_at": "2026-11-23T00:23:09+00:00",
+    "category": "Sports",
+    "fetched_at": "2026-11-23T10:02:15.676807+00:00"
+  },
+  {
+    "title": "Carlos Alcaraz scripts history, becomes just fourth Tennis player ever to achieve rare feat with ATP Fina - The Times of India",
+    "description": "Carlos Alcaraz scripts history, becomes just fourth Tennis player ever to achieve rare feat with ATP Fina The Times of India Alcaraz dispatches Zverev, wins first Nitto ATP Finals crown ATP Tour Carlos Alcaraz defeats top-ranked Alexander Zverev in ATP Finals ESPN India Carlos Alcaraz wins ATP Finals: Remarkable 84 days for Turin champion BBC Final Preview: Zverev vs. Alcaraz in Nitto ATP Finals championship blockbuster Nitto ATP Finals",
+    "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPdTJTRTNxLUVVMjkyNGVHQXNjdWs5eHMzM1JWUENWaWJQUHVEQVE4WmRwYzVwZFJERGtZVU9DdzdjdHQ0R25DTHo2LWNPZ2E5NGx2dm5DLV84SVNOS0RXMU1oQkZ4QldHdXpFclM5WHZfdnZuemNyVHN0REloN0J3d09NVGpiekRhU2h4M3NrRFRDbkZQb1NzZk53c3NDZUJtcGFyc1NOcURiY2xJdWp4b0J0Y0FOcGdScUNTWmpXUTZ3ajVIc29ES0Jyam5hVzRKZXVYZEdWaHhmUkVDc0kyUUxPRlJOT3ZURkN4aUFXOHRfUzk0Zm9SakZnbWZIMzNPWmtmdjVPVWIzV05XOGZiVzBvY3lLenNmVGhZZV9CRG5jSTNKVEh0bDd4RkZKT1E4VGJOTw?oc=5",
+    "source": "The Times of India",
+    "published_at": "2026-11-22T22:43:00+00:00",
+    "category": "Sports",
+    "fetched_at": "2026-11-23T10:02:15.676810+00:00"
+  },
+  {
+    "title": "Bruno Fernandes disputes Leny Yoro red card in Liverpool's rout of Man United - ESPN India",
+    "description": "Bruno Fernandes disputes Leny Yoro red card in Liverpool's rout of Man United ESPN India Mauricio Pochettino gets reality check as Liverpool ruin his Man United debut ESPN India Premier League reaction LIVE: Man Utd hammered by Liverpool; Brighton drop points at the top BBC Pochettino’s new-manager bounce falls flat with De Ligt move a disastrous step | Jamie Jackson The Guardian Pochettino’s De Ligt gamble proves costly, but Manchester United’s problems run deeper The New York Times",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWFFZYXNYVU43cTc5QlBZYjFLSjlmZ1FxaDVweXJHVGFwWFFXRlJ6VGprTldGWXFxbEJ0ZlBHZnloTXAwUHNQZGp5b0RmRi05SGVwVjhzMkR6S2t4Z3FWNWdMdXZuSnhPUjh6VFZtRjM2Nkh0TVBRQ0NmcVBUcXg0ejhpU3FreE1Ydm4wX2Fn?oc=5",
+    "source": "ESPN India",
+    "published_at": "2026-11-22T21:34:00+00:00",
+    "category": "General",
+    "fetched_at": "2026-11-23T10:02:15.676813+00:00"
+  },
+  {
+    "title": "'We are way past Covid times' - Gill wants saliva ban to be reversed - Cricinfo",
+    "description": "'We are way past Covid times' - Gill wants saliva ban to be reversed Cricinfo India captain Shubman Gill wants to reverse ban on using saliva to shine the ball BBC India tour of New Zealand: New Zealand vs India first Test in Wellington. Match ends in a tame draw The Hindu 'We Are Way Past Covid Times': Gill Wants ICC To Lift Saliva Ban Rediff “Don’t Think That Will Change”: Tom Latham Replies To Shubman Gill’s Comment On Saliva Usage Ban Sportscape Magazine",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNN0pEWi0tTGRQXzV5QWNYTFQyeEZIOTVLMU1Zb2xTeWVja3M1RDZxTjVVSlFQN09qZVcwTUhuWTlYZkVKS0dFSU82QzNSM3pKSmpHc3NURlRGVUdUYVNGUmlzWjRfRlNKeW1rM0ZyOWtsdDdlV3NaR2lDWkhBYUxIem00cDNSQ3JwWHU3TTlmcVBDVjVybEppbkozX3RHSEd2QVRWWW45V0hibm1pNzRjTDJrbGQ3NG9weElCVEJLUDZScFFEdDFCOVFiX2U?oc=5",
+    "source": "Cricinfo",
+    "published_at": "2026-11-23T07:28:14+00:00",
+    "category": "Sports",
+    "fetched_at": "2026-11-23T10:02:15.676817+00:00"
+  },
+  {
+    "title": "A Supermoon Is About To Meet The ‘Seven Sisters’ In The Night Sky - Forbes",
+    "description": "A Supermoon Is About To Meet The ‘Seven Sisters’ In The Night Sky Forbes Supermoon set to light up UK skies BBC Supermoon could worsen king tide flooding before Thanksgiving AccuWeather Beaver Moon 2026: When to see a full 'supermoon' rise this week, and another on Christmas Eve Live Science Beaver Moon 2026: When and How to See the Thanksgiving Supermoon WeatherBug",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbGJuNHRwR3BHcU1OTlR3emdoOTFZaEMxMUx0Ul9TRUFFZ0ZneUFZczZ1SWtBME5YMVY0emRhRFZpTl93eFJIb1RMZTlybTcwWGxjSFlkZDN6aFJURXZ2bGdFQjVlZEMyel9FNU1qbGwwelFHS1dwT1JiTU5fcHFiR3FFUHJWa1R0ODhQclFhMGVSNmZBSnNtYjhkNENNZ1FjWTVWODN0bmhhakd0andVZXE5X2FXTDg?oc=5",
+    "source": "Forbes",
+    "published_at": "2026-11-23T06:00:00+00:00",
+    "category": "Science",
+    "fetched_at": "2026-11-23T10:02:15.676822+00:00"
+  },
+  {
+    "title": "BepiColombo Returns Humanity to Mercury’s Orbit with Two-Spacecraft Mission - SpaceWatch.GLOBAL",
+    "description": "BepiColombo Returns Humanity to Mercury’s Orbit with Two-Spacecraft Mission SpaceWatch.GLOBAL Mercury gets its first visitor in years as a pair of spacecraft loop into orbit Phys.org European-Japanese BepiColombo mission becomes 2nd ever to arrive in orbit around Mercury Space Japan-Europe spacecraft BepiColombo begins orbit of Mercury, with a glitch reported The Hindu International Mission Arrives at Mercury to Study Its Mysteries The New York Times",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVUhxX2szaXFzc003bWJHalBRVnAzZGQ0eGVpT1VKbVRWN3lpMzdEUExyV0pQaGxYSUJYU3NFMEJfZXJWeHJiek1aeW1oWXV1UENHcU54cjRHUnNoUUZyNlRJRVE1cE9PdERybjFpcC1IQm0yaFhmVndJazM2bnFzeVAwMmVoZXQ5VXRIck9vZ0ZoRE1pN2o1b3Y1Z3FNQzB2ZDRBSGJHMFBzT0x5dEE?oc=5",
+    "source": "SpaceWatch.GLOBAL",
+    "published_at": "2026-11-23T08:15:35+00:00",
+    "category": "Technology",
+    "fetched_at": "2026-11-23T10:02:15.676826+00:00"
+  },
+  {
+    "title": "As NASA's Voyager 1 reaches one light-day from Earth, Microsoft AI CEO Mustafa Suleyman says: Built with - The Times of India",
+    "description": "As NASA's Voyager 1 reaches one light-day from Earth, Microsoft AI CEO Mustafa Suleyman says: Built with The Times of India Voyager 1 Engineers Analyze Data Issue, Ready to Confirm Light-day NASA Science (.gov) NASA probe achieves light-day milestone and is 'not done yet' Reuters Voyager 1's light-day milestone: 50 years of amazing solar system discoveries in photos Live Science Voyager 1 hit one light day but isn't sending home any data right now Mashable",
+    "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPVFRZQzloamJkRE40M2pJREVaeHlxbC10ejRFcXZkWFU1Sk1aY2ltWVppRnJrb0Njek9TRlVVa21WdFpORTZwdDV2aVcwLUJyNml6NVlJenBLeXcyWk9zYThseU9xa0d0b1J6amV5cmFzV0lUY3F3RzVHWm1ib3RkUkhUTDdxVFlHbTFnb0xJT0M1dGhqYVlzMHJJdmt4TkstZXcyWmV2YmVVdU1fZk9VaFl3RWJUbFhVX3R4S09uMW1lWGtINXEzcjE4NndIWGstcnVndERBM2M5MjUybWZoaS1HUTVrd1NjMXpuQXhpbXJCd1FXUlZENm42NnZpbUVWRFFZQnNDNmFfYjBPY19VMnZiaGxyX1RmS1JEZDdEcVZvZVZ0MG0yQTdfVFp0X09lTnE2edIBugJBVV95cUxQTUNKVlFja3M0cmVqY3ZWSXlXVnZac0swMlJ4SDhrcFBkR1lOTVJlMFlHczJtMzRsYnVYSnJwdWVLczdPaXowRTdDMS1JOVp6QzVGb2h0ZzRlVGZNY1g2LU55LWpXcFQ4S3BIRVBSSWJ4OENleVBOZnN0c3ZZZDlCbkM3ZFpWLWhROFd3UlJvRm5OeWl2U3NCcm1JOEs3WGU5LUJKMmVTWnV1cllqZVV3MFZqM2lxV3hlMG9ZVUlaODhFVV80RTI3d1JhQ202SjlLX0tibGlfUFgwLTVNQWZ3MFNlTjNEMnlTR2FvbDNsMXltazZTSmtFaXBvQlJrdENJQ21ONEtockxkSG9GMnBpN1ZBdUdLSjJmMFdOWDlmSlU5VEdXX0VyNTJ5WXJCZkdsUXJ3Y2YxOVVodw?oc=5",
+    "source": "The Times of India",
+    "published_at": "2026-11-22T03:09:00+00:00",
+    "category": "Technology",
+    "fetched_at": "2026-11-23T10:02:15.676830+00:00"
+  },
+  {
+    "title": "Scientists verify iconic M87* image, the first ever photo of a black hole, proving Einstein right - Starlust.org",
+    "description": "Scientists verify iconic M87* image, the first ever photo of a black hole, proving Einstein right Starlust.org Einstein was right! Scientists verify 1st image of a black hole ever captured Space Scientists independently confirm the authenticity of the first black hole image. Einstein's theory passes a new test NEWS.am TECH Independent Study Confirms First-Ever Black Hole Image, Validating Einstein’s Theory The New York Sun CSIRO machine learning reanalysis confirms 2019 M87 black hole image NewsBytes",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMEZyajhZR0RVclFiOUI3WkNzMjJmRGY5ZG5mMzhFUHBsQnA4cjdDSEFDenMzRlhzOE8wT0NBamI2QWlaelZiNEJfVlJpNXpsNVBUYVV6Rl90V0s1ZVUydnpZTWl5dUVESXlsdzlqbXpuZG1idVFlTGRaQ0VXbGdZT0NIbTlPTHV3ZGQ0OURuTUxVbXBFMDlkM2hNRHQxNFExVWNWMHZMdXBZa3gwRFM0ZkQzT2JPWlU?oc=5",
+    "source": "Starlust.org",
+    "published_at": "2026-11-23T07:25:40+00:00",
+    "category": "Science",
+    "fetched_at": "2026-11-23T10:02:15.676833+00:00"
+  },
+  {
+    "title": "PM lauds National HPV Vaccination campaign - PM India",
+    "description": "PM lauds National HPV Vaccination campaign PM India HPV vaccination: one crore doses administered in nine months The Hindu India Crosses Historic Milestone of 1 Crore HPV Vaccine Doses Administered in Less Than Nine Months, Marking Major Progress in Cervical Cancer Prevention www.pib.gov.in Over 1 crore HPV vaccines given to 14-year-old girls in nine months: Health Ministry ET HealthWorld Telangana scores 95.28 per cent in HPV drive The New Indian Express",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZDJwOXBVZkVJa1kwZ3ZGcDdwQXk2M3o3TWtCT2dWRFd5ZU9DdWU3UERGcVFGcHJIUVc5Tmh3STlCbExCRXpPUXdpUUhmbG1DM1NhQ2RqNWI3QzROTjY4S2pJalN3eFJsSnJZbDY1WWxTeXIwWVBwSXphWHBEUmtHZTVPaWFNRW9QRnF2b25MLVRxTG5veFE2Qm5hZ0s2OTc1VWt1VQ?oc=5",
+    "source": "PM India",
+    "published_at": "2026-11-23T09:33:45+00:00",
+    "category": "Health",
+    "fetched_at": "2026-11-23T10:02:15.676836+00:00"
+  },
+  {
+    "title": "Union Minister Dr Jitendra Singh stresses prevention, early detection and scientific innovations in healthcare - News On AIR",
+    "description": "Union Minister Dr Jitendra Singh stresses prevention, early detection and scientific innovations in healthcare News On AIR India shifts healthcare research focus towards prevention, precision medicine: Dr Jitendra Singh DD News 54th annual conference of RSDDI concludes in Bengaluru The Hindu India Strengthens Position as a Global Hub for Diabetes Research and Innovation The Indian Practitioner City diabetologist to attend RSSDI National Conference Star of Mysore",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPazAycmh5QmVpbmlQazdRa1ZBckhHSDlaalk1UDVLMnN2dU96Wmp4WmkyV1dBMlZ1b2o4anZDR2xoWDl5SHpHb0pxaWh0M2ZXdTNKUFlwOU9jN3RuQThYZDJtUFZsOGE1TXBrZ3hSVmoxZW04blowQ2lCRWVUcXd5ZU93SGxJUnhFbDMzOHBoLUlxSGtqVXJrRzlfQ0tscUJ2WVRTMkNkbzNKM2N2NXg1ZFhoYkpUMWtDT3Vwemo2QjdwQ0xIV2xiSFNiMU14SExR?oc=5",
+    "source": "News On AIR",
+    "published_at": "2026-11-22T13:54:51+00:00",
+    "category": "Health",
+    "fetched_at": "2026-11-23T10:02:15.676840+00:00"
+  },
+  {
+    "title": "Ageing Brains Are More Resilient To Sleepless Nights: New Research - NDTV",
+    "description": "Ageing Brains Are More Resilient To Sleepless Nights: New Research NDTV",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMVk4Mm55SW9mbDNRWGxZU3lGRjBQZW0xeWxiSGlrOHA3bjg1d2g2WjdRSWpnZ3RLZE5QeXctRjBXZDYxUlZWenp0WnlhY2NzbVl6RnpHLVNXNk1Da1ZOUFVwT04tRGdjUk82cEFIdDlZUzZCeTNUak1TWjFJUHRobzBVQjdlNk9kZ2ZuVk9lbGFrNVdZMjFvc1prbGtacGdTY2w0TGlHTW9CY0VwQTRUb1V4ZG1rbnM?oc=5",
+    "source": "NDTV",
+    "published_at": "2026-11-23T05:58:24+00:00",
+    "category": "Technology",
+    "fetched_at": "2026-11-23T10:02:15.676843+00:00"
+  },
+  {
+    "title": "Mepolizumab Cuts High-Dose Steroid Days in COPD - EMJ",
+    "description": "Mepolizumab Cuts High-Dose Steroid Days in COPD EMJ",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUkVubGw5cE5IZjRsWmNwMDNDaHhRZkp4VnpsdXc4UXBVTjUzUmUtNmhyWUI3Y3VkMk1IOEtmZzJoNkJKQlJQSDZ5TTZJQ1kwSFM2WGl3LTdRM2FkSlc2dXZDaWdSMy1RX0tQazBCZG1JajZkQ0E1VWN1dGlDSXU0WVZ2T1BEUS1JOVlMY1pLRzJoVWVkbmI4?oc=5",
+    "source": "EMJ",
+    "published_at": "2026-11-22T11:00:21+00:00",
+    "category": "General",
+    "fetched_at": "2026-11-23T10:02:15.676846+00:00"
+  }
+]
